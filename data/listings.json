@@ -1,0 +1,524 @@
+{
+  "last_verified": "December 25, 2026",
+  "listings": [
+    {
+      "name": "Legacy HydroX",
+      "url": "https://www.legacyhydrox.com/",
+      "city": "Lakeland",
+      "county": "polk",
+      "also": [],
+      "services": [
+        "Hydrovac excavation",
+        "Precision potholing / daylighting",
+        "Private utility locating",
+        "Subsurface utility engineering (SUE)",
+        "Storm drain & culvert cleaning",
+        "CCTV pipeline inspection"
+      ],
+      "summary": "Lakeland hydro excavation company founded by brothers with over 15 years of industry experience. Its site lists hydrovac excavation, precision potholing (daylighting), private utility locating, SUE, caisson excavation, and storm drain and culvert cleaning, with 24/7 phone availability.",
+      "source": "https://www.legacyhydrox.com/",
+      "phone": "(863) 664-1820"
+    },
+    {
+      "name": "InSight Underground Solutions",
+      "url": "https://insight-underground.com/",
+      "city": "Lakeland",
+      "county": "polk",
+      "also": [
+        "hillsborough",
+        "orange"
+      ],
+      "services": [
+        "Vacuum truck services",
+        "Hydro excavation & soft dig",
+        "Potholing",
+        "Hydro jetting",
+        "CCTV inspection"
+      ],
+      "summary": "Lakeland drainage and vacuum truck company at 1438 E Gary Rd. Its vacuum truck services page says its combination vac truck also handles hydro excavation, soft dig, and potholing, and lists coverage across Polk, Hillsborough, and Orange counties with a 24/7 emergency line.",
+      "source": "https://insight-underground.com/services/vacuum-truck-services/",
+      "phone": "(863) 864-5790"
+    },
+    {
+      "name": "Blackhorse Underground Inc",
+      "url": "https://www.bhufl.com/",
+      "city": "Lakeland",
+      "county": "polk",
+      "also": [],
+      "services": [
+        "Hydro vac",
+        "Water, force & reclaim mains",
+        "Sanitary sewer mains",
+        "Directional drilling & fusion",
+        "TV inspections"
+      ],
+      "summary": "Lakeland utility infrastructure contractor with more than 40 years of experience on water mains, sanitary sewer systems, and directional drilling for commercial and municipal clients throughout Central Florida. Its site lists hydro vac among its projects and services and describes the company as licensed, insured, and bonded.",
+      "source": "https://www.bhufl.com/",
+      "phone": "(863) 614-8324",
+      "license": "CUC1226200"
+    },
+    {
+      "name": "Shenandoah",
+      "url": "https://shenandoahus.com/",
+      "city": "Boca Raton",
+      "county": "palm-beach",
+      "also": [
+        "polk",
+        "orange",
+        "duval",
+        "lee",
+        "hillsborough",
+        "st-lucie",
+        "broward"
+      ],
+      "services": [
+        "Hydro excavation services",
+        "Stormwater & sanitary cleaning",
+        "CCTV inspection",
+        "CIPP pipe rehabilitation",
+        "Culvert repair"
+      ],
+      "summary": "Pipeline cleaning, inspection, and rehabilitation contractor whose site lists hydro excavation services to help eliminate strikes, service disruptions, and safety risks. Its homepage lists Florida offices in Boca Raton (HQ), Lakeland, Orlando, Jacksonville, Fort Myers, Tampa, Fort Pierce, and Pompano Beach.",
+      "source": "https://shenandoahus.com/"
+    },
+    {
+      "name": "Clearsite Industrial",
+      "url": "https://clearsiteind.com/",
+      "city": "Tampa",
+      "county": "hillsborough",
+      "also": [],
+      "services": [
+        "Vacuum excavation",
+        "Hydrovac services",
+        "Industrial vacuum services"
+      ],
+      "summary": "Hydrovac and vacuum excavation company headquartered in New Jersey with a Tampa office at 1311 US Hwy 301, serving rail, utilities, water and sewer, construction, and industrial clients.",
+      "source": "https://clearsiteind.com/contact/",
+      "phone": "833-723-3822"
+    },
+    {
+      "name": "Safe Site LLC",
+      "url": "https://safesitellc.com/",
+      "city": "Florida (city not stated on its site)",
+      "county": "hillsborough",
+      "also": [],
+      "services": [
+        "Hydro excavation",
+        "Utility locating",
+        "GPR & concrete scanning",
+        "SUE/SUI services",
+        "Utility mapping"
+      ],
+      "summary": "Underground utility locating and hydrovac company offering utility locating, hydro excavation, GPR and concrete scanning, utility mapping, and SUE services. Its site lists a Florida phone line, (813) 656-8518, and a Florida hydrovac page for contractors, utility companies, and municipalities.",
+      "source": "https://safesitellc.com/",
+      "phone": "(813) 656-8518"
+    },
+    {
+      "name": "Flotech Environmental",
+      "url": "https://flotechenvironmental.com/",
+      "city": "Miami Springs",
+      "county": "miami-dade",
+      "also": [
+        "hillsborough",
+        "orange",
+        "broward"
+      ],
+      "services": [
+        "Hydro excavation & hydrovac",
+        "Vacuum excavation & vac truck",
+        "Daylighting & utility potholing",
+        "Utility pole setting & trenching",
+        "Pipe cleaning & CCTV inspection"
+      ],
+      "summary": "Florida wastewater and drainage contractor with offices in Miami Springs, Brandon (Tampa Bay), Orlando, and Hollywood (Fort Lauderdale), serving statewide. Its site describes hydro excavation, daylighting, utility potholing, and vacuum truck services for municipalities and contractors.",
+      "source": "https://flotechenvironmental.com/areas-we-serve/",
+      "phone": "(866) 299-3323",
+      "license": "CGC 061052"
+    },
+    {
+      "name": "Vacutek",
+      "url": "https://vacutek.com/",
+      "city": "Southeast U.S. (serves Florida)",
+      "county": "hillsborough",
+      "also": [
+        "orange",
+        "duval",
+        "sarasota"
+      ],
+      "services": [
+        "Hydrovac / hydro excavation",
+        "Sewer services",
+        "CCTV inspection",
+        "Lift station cleaning"
+      ],
+      "summary": "Hydrovac, jetting, and CCTV company serving the Southeast. It publishes Florida hydro excavation pages for Tampa, Orlando, Jacksonville, and Sarasota.",
+      "source": "https://vacutek.com/",
+      "phone": "(404) 737-8822"
+    },
+    {
+      "name": "Atlantic Pipe Services",
+      "url": "https://atlanticpipe.us/",
+      "city": "Florida (multiple offices)",
+      "county": "orange",
+      "also": [
+        "duval",
+        "hillsborough",
+        "palm-beach",
+        "alachua",
+        "lee",
+        "leon",
+        "sumter"
+      ],
+      "services": [
+        "Hydro excavating",
+        "Utility locating",
+        "Potholing",
+        "Slot trenching"
+      ],
+      "summary": "Pipeline services company whose hydro excavating and utility locating page lists Florida offices and service areas in Orlando, Jacksonville, Tampa, West Palm Beach, Gainesville, Fort Myers, Tallahassee, and Wildwood. Its site shows licenses CGC1525525 and CUC1224103.",
+      "source": "https://atlanticpipe.us/hydro-excavating-utility-locating/",
+      "phone": "407-792-1360",
+      "license": "CUC1224103"
+    },
+    {
+      "name": "ProVac Services, LLC",
+      "url": "https://provac.biz/",
+      "city": "Oviedo",
+      "county": "seminole",
+      "also": [
+        "orange",
+        "osceola",
+        "lake",
+        "polk"
+      ],
+      "services": [
+        "Hydro excavation",
+        "Vac truck pipe cleaning",
+        "CCTV inspection",
+        "Storm drain cleaning",
+        "Trenchless repair"
+      ],
+      "summary": "Oviedo-based company providing hydro excavation, vac truck pipe cleaning, CCTV inspection, storm drain cleaning, and trenchless repair in Orlando and Central Florida. Its site lists Orange, Seminole, Osceola, Lake, and Polk counties.",
+      "source": "https://provac.biz/",
+      "phone": "321-244-7800"
+    },
+    {
+      "name": "Southeastern Surveying and Mapping Corporation (SSMC)",
+      "url": "https://southeasternsurveying.com/",
+      "city": "Orlando",
+      "county": "orange",
+      "also": [
+        "duval",
+        "lake",
+        "osceola",
+        "washington",
+        "jackson",
+        "bay",
+        "escambia"
+      ],
+      "services": [
+        "Subsurface utility engineering (SUE)",
+        "Vacuum excavation (test holes)",
+        "Utility location & mapping",
+        "Ground penetrating radar"
+      ],
+      "summary": "Surveying and mapping firm serving all of Florida, with offices listed in Orlando, Jacksonville, Leesburg, Kissimmee, Chipley, Marianna, Panama City, and Pensacola. Its SUE services page lists vacuum excavation (test holes), exploratory excavations, and GPR.",
+      "source": "https://southeasternsurveying.com/services/subsurface-utility-engineering-sue-services/"
+    },
+    {
+      "name": "HydroExcavators, LLC",
+      "url": "https://www.hydroexcavators.com/",
+      "city": "Palmetto",
+      "county": "manatee",
+      "also": [
+        "palm-beach",
+        "st-johns"
+      ],
+      "services": [
+        "Hydro excavation",
+        "CCTV"
+      ],
+      "summary": "Hydro excavation provider that says it is trusted by major utility providers throughout the Southeast. Its site lists Florida locations in Palmetto, West Palm Beach, and St. Augustine.",
+      "source": "https://www.hydroexcavators.com/"
+    },
+    {
+      "name": "Atlantic Soft Dig",
+      "url": "https://www.atlanticsoftdig.com/",
+      "city": "Jacksonville",
+      "county": "duval",
+      "also": [],
+      "services": [
+        "Vacuum excavation",
+        "Hydro excavation",
+        "GPR",
+        "Subsurface utility engineering (SUE)"
+      ],
+      "summary": "Jacksonville company providing vacuum excavation, hydro excavation, GPR, and SUE services, including visual locates and test holes (potholes) for architects, engineers, and contractors. Its site says it is headquartered in Jacksonville and serves Florida and the Southeast.",
+      "source": "https://www.atlanticsoftdig.com/",
+      "phone": "(904) 834-1130"
+    },
+    {
+      "name": "Sunstate Environmental Group",
+      "url": "https://sunstateenvironmentalgroup.com/",
+      "city": "Ocala",
+      "county": "marion",
+      "also": [],
+      "services": [
+        "Vac truck services",
+        "Excavation & underground utilities",
+        "24/7 spill response",
+        "Hydro jetting & storm drains"
+      ],
+      "summary": "Ocala-based environmental services company offering 24/7 emergency spill response statewide, with vac truck services, excavation and underground utilities, and hydro jetting and storm drain services listed on its site.",
+      "source": "https://sunstateenvironmentalgroup.com/",
+      "phone": "(352) 605-2576"
+    },
+    {
+      "name": "Don Mar, LoJac",
+      "url": "https://donmarinc.com/",
+      "city": "Naples",
+      "county": "collier",
+      "also": [
+        "lee"
+      ],
+      "services": [
+        "Hydro excavation",
+        "Hydro jet-vac",
+        "Catch basin cleaning",
+        "Storm water services"
+      ],
+      "summary": "Naples storm water company serving Bonita Springs, Marco Island, Fort Myers, and Southwest Florida, offering hydro excavation, jet-vac, catch basin cleaning, and storm water services for contractors, municipalities, and property managers.",
+      "source": "https://donmarinc.com/",
+      "phone": "239-571-3214"
+    },
+    {
+      "name": "American Contracting & Excavation",
+      "url": "https://acefl.com/",
+      "city": "Naples",
+      "county": "collier",
+      "also": [],
+      "services": [
+        "Hydrovac & vacuum services",
+        "Underground utilities",
+        "Earthwork & site development",
+        "Jetting & CCTV inspection"
+      ],
+      "summary": "Naples heavy civil, site development, and underground utility contractor serving Southwest Florida. Its site lists hydrovac and vacuum services for utility daylighting and site support.",
+      "source": "https://acefl.com/",
+      "phone": "239.944.0935",
+      "license": "CUC1226611"
+    },
+    {
+      "name": "Southeast Services of the Treasure Coast",
+      "url": "https://southeastservices.com/",
+      "city": "Vero Beach",
+      "county": "indian-river",
+      "also": [],
+      "services": [
+        "Hydro excavation",
+        "Vac truck services",
+        "Sewer & stormwater assessment",
+        "Trenchless rehabilitation"
+      ],
+      "summary": "Vero Beach sanitary sewer and stormwater infrastructure company that says it operates statewide across all 67 Florida counties. Its services list includes hydro excavation and vac truck services.",
+      "source": "https://southeastservices.com/services",
+      "phone": "772-226-7416",
+      "license": "CUC1223872"
+    },
+    {
+      "name": "American Water, Sewer & Drain (AWSD)",
+      "url": "https://awsdus.com/",
+      "city": "Vero Beach",
+      "county": "indian-river",
+      "also": [],
+      "services": [
+        "Vactor hydro-excavation",
+        "VAC truck services",
+        "CIPP",
+        "CCTV",
+        "Directional drilling"
+      ],
+      "summary": "Vero Beach trenchless pipeline contractor serving the Treasure Coast and statewide Florida. Its site lists a Vactor fleet for storm and sewer cleaning and hydro-excavation, and describes the company as a Florida Certified Underground Utility Contractor.",
+      "source": "https://awsdus.com/",
+      "phone": "(833) 379-2973",
+      "license": "CUC 1225741"
+    },
+    {
+      "name": "Mitchell Excavation Inc.",
+      "url": "https://www.mitchell-exc.com/",
+      "city": "West Palm Beach",
+      "county": "palm-beach",
+      "also": [],
+      "services": [
+        "Hydro excavation",
+        "Vacuum truck services"
+      ],
+      "summary": "Veteran-owned hydro excavation and vacuum truck company in West Palm Beach serving South Florida.",
+      "source": "https://www.mitchell-exc.com/",
+      "phone": "(561) 221-2290"
+    },
+    {
+      "name": "Seacoast Septic & Plumbing",
+      "url": "https://seacoastsepticandplumbing.com/",
+      "city": "West Palm Beach",
+      "county": "palm-beach",
+      "also": [],
+      "services": [
+        "Vactor jetting",
+        "Hydro excavation",
+        "Industrial vacuuming",
+        "Stormwater services"
+      ],
+      "summary": "West Palm Beach plumbing and septic company whose commercial services include Vactor jetting and hydro excavation using a hydrovac and vacuum truck, serving Wellington, Boynton Beach, Lake Worth, and Palm Beach Gardens.",
+      "source": "https://seacoastsepticandplumbing.com/commercial-services/vactor-jetting-hydro-excavation/",
+      "phone": "(561) 478-7878"
+    },
+    {
+      "name": "Adler Hydro Vac",
+      "url": "https://adlerhydro.com/",
+      "city": "Pompano Beach",
+      "county": "broward",
+      "also": [
+        "palm-beach",
+        "miami-dade",
+        "orange",
+        "collier"
+      ],
+      "services": [
+        "Hydrovac excavation",
+        "Daylighting & potholing",
+        "Slot trenching",
+        "Air excavation",
+        "Utility locating",
+        "Industrial vacuum services"
+      ],
+      "summary": "Hydrovac, industrial cleaning, and vacuum company at 1330 SW 12th Avenue, Pompano Beach. Its Florida page describes statewide hydro excavation, daylighting, utility locating, and industrial vacuum services, and its contact page lists Palm Beach, Broward, Miami-Dade, Orange, and Collier counties among its service areas.",
+      "source": "https://adlerhydro.com/contact-us/",
+      "phone": "888-323-5374"
+    },
+    {
+      "name": "US Utility Services",
+      "url": "https://www.usutilityservices.us/",
+      "city": "Pompano Beach",
+      "county": "broward",
+      "also": [
+        "miami-dade",
+        "palm-beach",
+        "brevard",
+        "st-lucie",
+        "martin",
+        "monroe",
+        "indian-river"
+      ],
+      "services": [
+        "Hydro excavation",
+        "Soft dig vacuum excavation",
+        "Vacuum truck services",
+        "Sewer & storm drain cleaning",
+        "24/7 emergency response"
+      ],
+      "summary": "South Florida vac truck and hydro excavation company that says it has served Vero Beach to the Florida Keys since 2014, with 24/7 emergency response. It also publishes a Brevard County vac truck page for Melbourne and Palm Bay.",
+      "source": "https://www.usutilityservices.us/hydro-excavation",
+      "phone": "(954) 937-1488"
+    },
+    {
+      "name": "US Utility Potholing & Air Excavation",
+      "url": "https://usutilitypotholing.com/",
+      "city": "Pompano Beach",
+      "county": "broward",
+      "also": [
+        "miami-dade",
+        "palm-beach",
+        "collier",
+        "lee",
+        "st-lucie"
+      ],
+      "services": [
+        "Hydro excavation & hydrovac",
+        "Utility potholing",
+        "Private utility locating",
+        "GPR scanning",
+        "Vacuum excavation",
+        "SUE"
+      ],
+      "summary": "Pompano Beach company serving South Florida with hydro excavation, utility potholing, private utility locating, GPR scanning, vacuum excavation, and SUE. Its site lists Broward, Miami-Dade, and Palm Beach counties, plus Naples, Fort Myers, and Port St. Lucie.",
+      "source": "https://usutilitypotholing.com/hydro-excavation",
+      "phone": "(954) 849-2859"
+    },
+    {
+      "name": "Focus Utility Services",
+      "url": "https://focusutilityservices.com/",
+      "city": "Miramar",
+      "county": "broward",
+      "also": [],
+      "services": [
+        "Hydro excavation",
+        "Soft dig excavation",
+        "Ground penetrating radar",
+        "Daylighting & slot trenching",
+        "Pole holes"
+      ],
+      "summary": "Woman- and minority-owned hydro excavation provider at 2600 South State Road 7, Miramar, focused on the power delivery industry, offering GPR, soft dig excavation, daylighting, slot trenching, and pole holes.",
+      "source": "https://focusutilityservices.com/services",
+      "phone": "(786) 265-8372"
+    },
+    {
+      "name": "ToroVac (Torovac Services USA LLC)",
+      "url": "https://torovac.com/",
+      "city": "Miami Gardens",
+      "county": "miami-dade",
+      "also": [],
+      "services": [
+        "Hydro excavation",
+        "Daylighting & potholing",
+        "Test holes",
+        "Culvert & catch basin cleaning",
+        "Drill mud removal"
+      ],
+      "summary": "Hydro excavation company at 99 NW 183 St., Miami Gardens, serving South Florida (and Toronto). Its site lists test holes, daylighting and potholing, culvert and catch basin cleaning, and drill mud removal.",
+      "source": "https://torovac.com/"
+    },
+    {
+      "name": "Southeast Locates (Soft Digs)",
+      "url": "https://www.softdigs.com/",
+      "city": "Florida (city not stated on its site)",
+      "county": "broward",
+      "also": [],
+      "services": [
+        "Hydro excavation soft digs",
+        "Pothole excavation",
+        "Utility locating",
+        "Subsurface utility engineering"
+      ],
+      "summary": "Florida underground utility locating, hydro excavation, and subsurface utility engineering provider. Its site describes soft digs using hydro excavation and pothole excavation for damage prevention.",
+      "source": "https://www.softdigs.com/",
+      "phone": "954-931-7056"
+    },
+    {
+      "name": "Trenchless Drilling, LLC",
+      "url": "https://trenchlessdrilling.us/",
+      "city": "Miami",
+      "county": "miami-dade",
+      "also": [
+        "palm-beach",
+        "orange",
+        "marion",
+        "hillsborough",
+        "alachua",
+        "duval",
+        "seminole",
+        "osceola"
+      ],
+      "services": [
+        "Trenchless drilling / HDD",
+        "Hydro excavation",
+        "Trenching & excavation",
+        "Conduit installation"
+      ],
+      "summary": "Miami-based trenchless drilling and directional boring contractor. Its site includes hydro excavation and trenching pages for Orlando, Tampa, Ocala, West Palm Beach, and other Florida cities.",
+      "source": "https://trenchlessdrilling.us/",
+      "phone": "(305) 600-1734",
+      "license": "CGC1526763"
+    }
+  ]
+}
